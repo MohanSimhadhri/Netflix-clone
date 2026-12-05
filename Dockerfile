@@ -1,4 +1,4 @@
-FROM node:18-alpine as builder
+FROM nginx:1.30.7-alpine as builder
 WORKDIR /app
 COPY ./package.json .
 COPY ./yarn.lock .
